@@ -1,0 +1,137 @@
+{
+  "name": {
+    "first": "Potheesh",
+    "last": "Sibbala",
+    "full": "Potheesh Sibbala"
+  },
+  "email": "sibbalapotheesh@gmail.com",
+  "tagline": "Full Stack Engineer shipping secure, high-performance web apps.",
+  "description": "Full Stack Developer based in Tirupathi. Building MERN and MEAN stack and NestJS applications with a focus on security, scale, and clean architecture.",
+  "roles": {
+    "short": "Full Stack Engineer",
+    "detailed": "React.js · Node.js · NestJS"
+  },
+  "location": {
+    "based": "Tirupathi, Andhra Pradesh",
+    "availability": "Worldwide",
+    "timezone": "Asia/Kolkata",
+    "timezoneLabel": "IST (UTC+5:30)"
+  },
+  "available": true,
+  "bio": "Full Stack Engineer with 3 years of end-to-end ownership across MERN and MEAN stack and NestJS applications in cybersecurity, e-commerce, and pharma domains. Architected and shipped 80+ production RESTful APIs and secured platforms for 2,000+ users via JWT and RBAC systems. Transitioned from Civil Engineering into software development, bringing strong analytical and systems-level thinking to every layer of the stack.",
+  "stats": [
+    { "value": "3+", "label": "Years Experience" },
+    { "value": "80+", "label": "APIs Shipped" },
+    { "value": "2000+", "label": "Users Secured" }
+  ],
+  "skills": [
+    "React.js",
+    "Node.js",
+    "NestJS",
+    "TypeScript",
+    "MongoDB",
+    "PostgreSQL",
+    "Redis",
+    "AWS EC2",
+    "Docker",
+    "JWT / OAuth 2.0",
+    "Redux Toolkit",
+    "GitHub Actions"
+  ],
+  "experience": [
+    {
+      "id": 1,
+      "role": "Full Stack Engineer",
+      "company": "Raidu Inc",
+      "companyShort": "RAIDU INC",
+      "type": "Full-time",
+      "location": "Tirupathi, Andhra Pradesh",
+      "period": "Feb 2025",
+      "periodEnd": "Present",
+      "bullets": [
+        "Architected MongoDB schemas with optimized indexing to manage 500+ AI firewall rules and threat detection records, cutting data retrieval time by 50%.",
+        "Integrated real-time event-driven chat APIs for instant alert notifications on critical security events, reducing mean incident response time by 60%.",
+        "Built 25+ modular React.js components with custom hooks powering dashboard, analytics, and configuration screens across the platform.",
+        "Engineered 30+ RESTful APIs for firewall management and third-party security service integration, sustaining 99% uptime across critical workflows."
+      ],
+      "desc": "Cybersecurity platform — AI firewall management, real-time threat detection, and security analytics.",
+      "tech": ["React.js", "Node.js",  "PostgreSQL","NestJS", "Docker", "Redis", "AWS EC2"]
+    },
+    {
+      "id": 2,
+      "role": "Full Stack Engineer",
+      "company": "Devlexus Solutions Pvt Ltd",
+      "companyShort": "DEVLEXUS",
+      "type": "Full-time",
+      "location": "Tirupathi, Andhra Pradesh",
+      "period": "Mar 2023",
+      "periodEnd": "Feb 2025",
+      "bullets": [
+        "Delivered 3 production-grade MERN and MEAN stack applications across cybersecurity, pharma, and e-commerce domains.",
+        "Designed and maintained 50+ RESTful APIs with structured error handling, input validation, and security-first implementation across multiple client platforms.",
+        "Implemented JWT authentication and RBAC systems across 3 platforms, securing access for 2,000+ users and reducing unauthorized access by up to 95%.",
+        "Optimized MongoDB and PostgreSQL performance via strategic indexing and query restructuring, improving API response times by up to 40%.",
+        "Engineered responsive React.js interfaces with Redux state management and Tailwind CSS for consistent cross-device performance."
+      ],
+      "desc": "Multi-domain client delivery — cybersecurity, pharma, and e-commerce production applications.",
+      "tech": [
+        "Angular",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Redis",
+        "JWT",
+        "Tailwind CSS"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Raidu AI Firewall Platform",
+      "subtitle": "Enterprise AI firewall and security management platform",
+      "type": "Cybersecurity",
+      "link": "https://www.raidu.com/",
+      "image": "/assets/raid.png",
+      "tech": [
+        "React.js",
+        "NestJS",
+        "MongoDB",
+        "REST APIs",
+        "JWT",
+        "RBAC",
+        "Custom Hooks",
+        "External APIs"
+      ],
+      "desc": "Built and enhanced an enterprise AI firewall platform managing 500+ security rules, policies, and threat detection records with optimized MongoDB schemas and indexing, improving data retrieval performance by 50%. Developed 30+ scalable RESTful APIs for firewall management and external security integrations, achieving 99% uptime for critical workflows. Created 25+ reusable React.js components and integrated real-time chat and alert APIs, reducing incident response time by 60% for security monitoring and threat management."
+    },
+    {
+      "id": 2,
+      "title": "Airotect",
+      "subtitle": "Chemical exposure monitoring SaaS",
+      "type": "Client Project",
+      "link": "https://xplosafe.com",
+      "image": "/assets/airotect.png",
+      "tech": ["Angular", "Node.js", "MongoDB", "JWT", "RBAC"],
+      "desc": "JWT authentication with granular RBAC managing secure access for 1,000+ users, reducing unauthorized access by 95%. 20+ RESTful APIs powering real-time chemical exposure monitoring and badge analytics. 15+ reusable Angular components cut new module development time by 30%."
+    },
+    {
+      "id": 3,
+      "title": "Skill Market",
+      "subtitle": "Freelance marketplace platform",
+      "type": "Marketplace",
+      "link": "https://skill-market-app.vercel.app/",
+      "image": "/assets/skill.png",
+      "tech": ["React.js", "Node.js", "MongoDB", "Tailwind CSS", "Vercel"],
+      "desc": "Full-featured freelance marketplace enabling service browsing, gig posting, and end-to-end order management. Responsive React.js and Tailwind CSS interface with backend services for listings, order workflows, and user interactions. Deployed on Vercel with CI/CD for zero-downtime releases."
+    }
+  ],
+  "publications": [],
+  "socials": [
+    { "label": "GitHub", "href": "https://github.com/sibbala-potheesh" },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/sibbala-potheesh"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "site": {
+    "tagline": "Potheesh Sibbala — Portfolio"
+  },
+  "hero": {
+    "taglineHighlight": "Full Stack Engineer",
+    "freelanceNote": "Open to new opportunities.",
+    "availableLabel": "Available for work",
+    "pills": ["React.js", "Node.js", "NestJS", "Tirupathi, India"],
+    "specialistStat": { "value": "MERN Stack", "label": "Specialist" }
+  },
+  "interstitial": {
+    "availabilityLabel": "Availability",
+    "basedInLabel": "Based in",
+    "statLabels": ["Years\nexperience", "APIs\nshipped", "Users\nsecured"]
+  },
+  "footer": {
+    "eyebrow": "Open to interesting problems",
+    "ctaLines": ["Let's build", "something", "worth"],
+    "ctaAccent": "shipping."
+  }
+}
